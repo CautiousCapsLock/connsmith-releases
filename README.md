@@ -6,7 +6,7 @@ Terminal client for network engineers on Windows 11 (64-bit). Tabbed SSH, Telnet
 
 This repository publishes the installers only. Download them from the [Releases page](https://github.com/CautiousCapsLock/connsmith-releases/releases/latest).
 
-**Status:** in testing. The latest stable release is 0.2.9.
+**Status:** in testing. The latest stable release is 0.2.10.
 
 ## Contents
 
